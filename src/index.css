@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-baba-red: #C82A27;
+  --color-baba-yellow: #F2B705;
+  --color-baba-dark: #3A2218;
+  --color-baba-light: #FFF8E7;
+  --font-display: 'Anton', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@utility perspective-1000 {
+  perspective: 1000px;
+}

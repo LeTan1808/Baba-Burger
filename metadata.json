@@ -1,0 +1,5 @@
+{
+  "name": "Baba Burger",
+  "description": "A full-stack burger ordering system with a customer-facing menu and an admin dashboard to manage orders, menu items, and view statistics.",
+  "requestFramePermissions": []
+}
